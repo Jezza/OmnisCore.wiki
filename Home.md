@@ -6,7 +6,7 @@ Utility classes.
 Features
 ---
 
-Just a quick run-through of all the important features.  
+Just a quick run-through of all the important features. (Until I couldn't be bothered anymore...)  
 
 ###Networking API (Piping and tubes)  
 ---
