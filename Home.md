@@ -1,1 +1,1 @@
-Welcome to the OmnisCore wiki!
+## Welcome to the OmnisCore wiki!
