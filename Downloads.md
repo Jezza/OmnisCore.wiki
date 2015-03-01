@@ -1,11 +1,15 @@
 ## All Downloads
 
-## ATTENTION - ThaumicPipe users!
-ThaumicPipes doesn't fully support v0.0.5  yet, so I'll kindly ask you to download the 0.0.4 version.  
+## ATTENTION - DimensionalPockets users!
+DimensionalPockets doesn't fully support v0.0.6  yet, so I'll kindly ask you to download the 0.0.5 version.  
 Sorry for the inconvenience!  
 I'm working on it. ;)  
 
 ### 1.7.10
+v0.0.6  
+* Universal - [DropBox](http://bit.ly/1CbDSId)  
+* Developer - [DropBox](http://bit.ly/1CbDObi)  
+
 v0.0.5  
 * Universal - *(temporary link)* [GitHub](https://github.com/NPException42/Dimensional-Pockets/releases/download/0.10.0/OmnisCore-0.0.5.jar)
 
