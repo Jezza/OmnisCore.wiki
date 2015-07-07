@@ -1,10 +1,5 @@
 ## All Downloads
 
-## ATTENTION - DimensionalPockets users!
-DimensionalPockets doesn't fully support v0.0.6  yet, so I'll kindly ask you to download the 0.0.5 version.  
-Sorry for the inconvenience!  
-I'm working on it. ;)  
-
 ### 1.7.10
 v0.0.6  
 * Universal - [DropBox](http://bit.ly/1CbDSId)  
